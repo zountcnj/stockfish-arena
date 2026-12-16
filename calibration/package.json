@@ -1,0 +1,7 @@
+{
+  "name": "stockfish-arena-calibration",
+  "private": true,
+  "description": "Measures the strength of Stockfish Arena's settings by chained matches",
+  "scripts": { "ladder": "node ladder.js", "ladder-depth": "node ladder-depth.js", "analyze": "node analyze.js" },
+  "dependencies": { "stockfish": "19.0.2" }
+}

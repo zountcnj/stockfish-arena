@@ -1,0 +1,134 @@
+{
+ "L": [
+  {
+   "name": "full d4",
+   "elo": null,
+   "random": 0,
+   "depth": 4
+  },
+  {
+   "name": "full d5",
+   "elo": null,
+   "random": 0,
+   "depth": 5
+  },
+  {
+   "name": "full d6",
+   "elo": null,
+   "random": 0,
+   "depth": 6
+  },
+  {
+   "name": "full d7",
+   "elo": null,
+   "random": 0,
+   "depth": 7
+  },
+  {
+   "name": "full d8",
+   "elo": null,
+   "random": 0,
+   "depth": 8
+  },
+  {
+   "name": "full d9",
+   "elo": null,
+   "random": 0,
+   "depth": 9
+  },
+  {
+   "name": "full d10",
+   "elo": null,
+   "random": 0,
+   "depth": 10
+  },
+  {
+   "name": "full d11",
+   "elo": null,
+   "random": 0,
+   "depth": 11
+  },
+  {
+   "name": "full d12",
+   "elo": null,
+   "random": 0,
+   "depth": 12
+  },
+  {
+   "name": "full d13",
+   "elo": null,
+   "random": 0,
+   "depth": 13
+  },
+  {
+   "name": "full d14",
+   "elo": null,
+   "random": 0,
+   "depth": 14
+  },
+  {
+   "name": "full d15",
+   "elo": null,
+   "random": 0,
+   "depth": 15
+  },
+  {
+   "name": "full d16",
+   "elo": null,
+   "random": 0,
+   "depth": 16
+  }
+ ],
+ "res": [
+  {
+   "hi": 33.5,
+   "n": 52
+  },
+  {
+   "hi": 38,
+   "n": 52
+  },
+  {
+   "hi": 28,
+   "n": 52
+  },
+  {
+   "hi": 36,
+   "n": 52
+  },
+  {
+   "hi": 31,
+   "n": 52
+  },
+  {
+   "hi": 28,
+   "n": 52
+  },
+  {
+   "hi": 31.5,
+   "n": 52
+  },
+  {
+   "hi": 30.5,
+   "n": 52
+  },
+  {
+   "hi": 25,
+   "n": 52
+  },
+  {
+   "hi": 28.5,
+   "n": 52
+  },
+  {
+   "hi": 23.5,
+   "n": 52
+  },
+  {
+   "hi": 26.5,
+   "n": 52
+  }
+ ],
+ "GAMES": 52,
+ "DEPTH": "per rung"
+}
